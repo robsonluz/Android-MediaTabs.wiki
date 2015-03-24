@@ -137,7 +137,10 @@ No arquivo de layout do _Fragment_ AudioFragment (/res/layout/fragment_audio.xml
 </LinearLayout>
 ----
 
+==== Capturando o evento _click_ do botão Play/Pause
+
 O código abaixo, mostra como capturar o evento _click_ do botão Play/Pause, na classe de _Fragment_ _AudioFragment_
+
 .AudioFragment.java
 [source,java]
 ----
@@ -186,4 +189,38 @@ public class AudioFragment extends Fragment {
 		Toast.makeText(this.getActivity(), "Botão Play/Pause clicado", Toast.LENGTH_LONG).show();    
     }
 }
+----
+
+=== Tocando Audio que está na pasta /res/raw
+
+Podemos adicionar arquivos de audio no projeto na pasta /res/raw, geralmente utilizado para arquivos _ringtones_
+
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela7.png[Audio na pasta raw]
+
+Agora para carregar e tocar este arquivo de audio, vamos primeiramente declarar um objeto _MediaPlayer_, classe disponível no Android para tocar Mídias.
+
+.AudioFragment.java
+[source,java]
+----
+public class AudioFragment extends Fragment {
+    private MediaPlayer ringtonePlayer;
+----
+
+Vamos também alterar o método _playRingTone_, para carregar e tocar o arquivo de audio:
+
+.AudioFragment.java
+[source,java]
+----
+    public void playRingTone(View view) {
+        if(ringtonePlayer==null) {
+            //Cria o player na primeira vez que o usuario clicou
+            ringtonePlayer = MediaPlayer.create(this.getActivity(), R.raw.pegasus);
+        }
+
+        if(ringtonePlayer.isPlaying()) {
+            ringtonePlayer.pause();
+        }else{
+            ringtonePlayer.start();
+        }
+    }
 ----
