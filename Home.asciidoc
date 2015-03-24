@@ -33,3 +33,7 @@ Na próxima vamos definir o nome do _Fragment_, e desmarcar as opções informad
 
 image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela5.png[Criando Fragment]
 
+Neste exemplo foram criados dois _Fragments_: AudioFragment e VideoFragment
+
+Quando criamos uma Activity com Tabs, o Android Studio espera que as classes que implementam _Fragment_ utilizem as classes disponíveis na biblioteca de _Support_ (biblioteca do Android que implementa recursos Novos em Versões antigas do Android). Porém, quando criamos um _Fragment_, no Android Studio, ele cria sem utilizar esta biblioteca, portanto, precisamos mudar o import de _android.app.Fragment_ para: _android.support.v4.app.Fragment_
+
