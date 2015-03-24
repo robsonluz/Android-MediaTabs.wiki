@@ -27,5 +27,9 @@ Ou seja, se eu eu precisar de duas abas, vou criar dois _Fragment_, um para cada
 
 Criando um Fragment no Android Studio:
 
-image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela4.png[Criando Activity com Tabs]
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela4.png[Criando Fragment]
+
+Na próxima vamos definir o nome do _Fragment_, e desmarcar as opções informadas na tela abaixo, isto irá gerar um código mais limpo.
+
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela5.png[Criando Fragment]
 
