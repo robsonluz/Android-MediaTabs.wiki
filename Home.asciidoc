@@ -347,7 +347,7 @@ https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/res/layo
 
 Na classe _VideoFragment.java_, adicionamos o código para fazer o carregamento do vídeo a partir de uma URL:
 
-.VideoFragment.java
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/VideoFragment.java[VideoFragment.java]
 [source,java]
 ----
 import android.widget.Button;
