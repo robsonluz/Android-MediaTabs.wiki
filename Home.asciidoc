@@ -137,3 +137,53 @@ No arquivo de layout do _Fragment_ AudioFragment (/res/layout/fragment_audio.xml
 </LinearLayout>
 ----
 
+O código abaixo, mostra como capturar o evento _click_ do botão Play/Pause, na classe de _Fragment_ _AudioFragment_
+.AudioFragment.java
+[source,java]
+----
+package social.fae.edu.mediatabs;
+
+
+import android.content.res.AssetFileDescriptor;
+import android.os.Bundle;
+import android.support.v4.app.Fragment;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.Button;
+import android.widget.Toast;
+
+
+/**
+ * A simple {@link Fragment} subclass.
+ */
+public class AudioFragment extends Fragment {
+
+    public AudioFragment() {
+        // Required empty public constructor
+    }
+
+    @Override
+    public View onCreateView(LayoutInflater inflater, ViewGroup container,
+                             Bundle savedInstanceState) {
+        View view = inflater.inflate(R.layout.fragment_audio, container, false);
+
+        //Capturando o onClick do botão via programação
+        Button cmdPlayRingTone = (Button) view.findViewById(R.id.cmdPlayRingTone);
+        cmdPlayRingTone.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                playRingTone(v);
+            }
+        });
+
+        return view;
+    }
+
+
+    //Método chamado quando o botão Play/Pause RingTone for clicado
+    public void playRingTone(View view) {
+		Toast.makeText(this.getActivity(), "Botão Play/Pause clicado", Toast.LENGTH_LONG).show();    
+    }
+}
+----
