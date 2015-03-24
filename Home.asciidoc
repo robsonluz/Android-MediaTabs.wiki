@@ -233,7 +233,7 @@ image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela8.
 
 O arquivo MP3 deve ser adicionado na pasta /assets/audio:
 
-image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela9.png[Arquivo MP3]
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela9.png[Arquivo MP3,height=400]
 
 Adicionando um novo botão no layout para Tocar/Pausar o MP3:
 
