@@ -58,7 +58,7 @@ import android.support.v4.app.Fragment;
 ----
 
 
-==== Alterando a TabActivity para carregas os _Fragment_ criados: _AudioFragment_ e _VideoFragment_
+==== Alterando a TabActivity para carregar os _Fragment_ criados: _AudioFragment_ e _VideoFragment_
 
 Na classe _TabActivity.java_, vamos alterar a _inner class_ _SectionsPagerAdapter_, presente dentro do código gerado pelo Android Studio.
 
