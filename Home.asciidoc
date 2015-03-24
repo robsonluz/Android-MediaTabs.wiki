@@ -112,7 +112,7 @@ Na classe _TabActivity.java_, vamos alterar a _inner class_ _SectionsPagerAdapte
 
 Nesta seção vamos trabalhar algumas formas de carregar e tocar mídias de audio em nossa aplicação.
 
-image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela6.png[Criando Fragment]
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela6.png[Criando Fragment,height=500]
 
 No arquivo de layout do _Fragment_ AudioFragment (/res/layout/fragment_audio.xml), vamos criar um botão para adicionar Tocar/Pausar um ringtone que será adicionado no projeto. Precisamos informar um ID no botão para poder capturar o evento _click_ na classe AudioFragment.
 
@@ -195,7 +195,7 @@ public class AudioFragment extends Fragment {
 
 Podemos adicionar arquivos de audio no projeto na pasta /res/raw, geralmente utilizado para arquivos _ringtones_
 
-image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela7.png[Audio na pasta raw]
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela7.png[Audio na pasta raw,height=500]
 
 Agora para carregar e tocar este arquivo de audio, vamos primeiramente declarar um objeto _MediaPlayer_, classe disponível no Android para tocar Mídias.
 
@@ -229,7 +229,7 @@ Vamos também alterar o método _playRingTone_, para carregar e tocar o arquivo 
 
 Agora vamos ver como tocar um arquivo MP3 que está na pasta assets.
 
-image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela8.png[Arquivo MP3 na pasta assets]
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela8.png[Arquivo MP3 na pasta assets,height=500]
 
 O arquivo MP3 deve ser adicionado na pasta /assets/audio:
 
@@ -315,11 +315,11 @@ E implementar o método _playMP3_ que é chamado quando o segundo botão for cli
 == Trabalhando com Vídeo
 Nesta seção vamos vem um exemplo de como carregar vídeos em nossas aplicações:
 
-image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela10.png[Vídeo]
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela10.png[Vídeo,height=500]
 
 No arquivo de layout do _VideoFragment_, adicionamos um botão para carregar o vídeo, e o component _VideoView_ para exibir o vídeo:
 
-.fragment_vido.xml
+.fragment_video.xml
 [source,xml]
 ----
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
