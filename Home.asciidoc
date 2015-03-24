@@ -9,6 +9,9 @@ Nesta seção vamos criar uma aplicação com divisão das telas utilizando Tabs
 
 image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela1.png[Aplicação com Tabs]
 
+=== Criando Activity do tipo Tabs
+
 Primeiramente, vamos criar uma Activity com suporte a Tabs no Android Studio.
 
 image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela2.png[Criando Activity com Tabs]
+
