@@ -9,9 +9,13 @@ Nesta seção vamos criar uma aplicação com divisão das telas utilizando Tabs
 
 image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela1.png[Aplicação com Tabs]
 
-=== Criando Activity do tipo Tabs
+=== Criando uma Tabbed Activity 
 
-Primeiramente, vamos criar uma Activity com suporte a Tabs no Android Studio.
+No Android Studio temos a opção de criar uma Tabbed Activity, esta opção já irá criar os arquivos básicos necessários para criar uma Tela com Tabs.
 
 image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela2.png[Criando Activity com Tabs]
 
+
+Passando para a próxima tela devemos fornecer o nome da Activity, e na opção _Navigation Style_ vamos escolher a opção: _Action Bar Tabs (with ViewPager)_, isto irá habilitar Tabs e navegação com Gestos entre as Tabs. 
+
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela3.png[Criando Activity com Tabs]
