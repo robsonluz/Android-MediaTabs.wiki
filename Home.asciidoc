@@ -306,3 +306,9 @@ E implementar o método _playMP3_ que é chamado quando o segundo botão for cli
         }
     }
 ----
+
+
+== Trabalhando com Vídeo
+Nesta seção vamos vem um exemplo de como carregar vídeos em nossas aplicações:
+
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela9.png[Vídeo]
