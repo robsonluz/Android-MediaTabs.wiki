@@ -35,10 +35,10 @@ image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela5.
 
 Neste exemplo foram criados dois _Fragments_: AudioFragment e VideoFragment
 
-Quando criamos uma Activity com Tabs, o Android Studio espera que as classes que implementam _Fragment_ utilizem as classes disponíveis na biblioteca de _Support_ (biblioteca do Android que implementa recursos Novos em Versões antigas do Android). Porém, quando criamos um _Fragment_, no Android Studio, ele cria sem utilizar esta biblioteca, portanto, precisamos mudar o import de _android.app.Fragment_ para: _android.support.v4.app.Fragment_, nas classes Criadas: AudioFragment e VideoFragment.
+Quando criamos uma Activity com Tabs, o Android Studio espera que as classes que implementam _Fragment_ utilizem as classes disponíveis na biblioteca de _Support_ (biblioteca do Android que implementa recursos Novos em Versões antigas do Android). Porém, quando criamos um _Fragment_, no Android Studio, ele cria sem utilizar esta biblioteca, portanto, precisamos mudar o import de _android.app.Fragment_ para: _android.support.v4.app.Fragment_, nas classes Criadas: https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/AudioFragment.java[AudioFragment.java] e https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/VideoFragment.java[VideoFragment.java].
 
 
-.AudioFragment.java
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/AudioFragment.java[AudioFragment.java]
 [source,java]
 ----
 import android.content.res.AssetFileDescriptor;
@@ -48,7 +48,7 @@ import android.support.v4.app.Fragment;
 ----
 
 
-.VideoFragment.java
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/VideoFragment.java[VideoFragment.java]
 [source,java]
 ----
 import android.content.res.AssetFileDescriptor;
@@ -141,7 +141,7 @@ No arquivo de layout do _Fragment_ AudioFragment (/res/layout/fragment_audio.xml
 
 O código abaixo, mostra como capturar o evento _click_ do botão Play/Pause, na classe de _Fragment_ _AudioFragment_
 
-.AudioFragment.java
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/AudioFragment.java[AudioFragment.java]
 [source,java]
 ----
 package social.fae.edu.mediatabs;
@@ -199,7 +199,7 @@ image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela7.
 
 Agora para carregar e tocar este arquivo de audio, vamos primeiramente declarar um objeto _MediaPlayer_, classe disponível no Android para tocar Mídias.
 
-.AudioFragment.java
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/AudioFragment.java[AudioFragment.java]
 [source,java]
 ----
 public class AudioFragment extends Fragment {
@@ -208,7 +208,7 @@ public class AudioFragment extends Fragment {
 
 Vamos também alterar o método _playRingTone_, para carregar e tocar o arquivo de audio:
 
-.AudioFragment.java
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/AudioFragment.java[AudioFragment.java]
 [source,java]
 ----
     public void playRingTone(View view) {
@@ -267,7 +267,7 @@ Adicionando um novo botão no layout para Tocar/Pausar o MP3:
 
 Agora, vamos criar outro MediaPlayer para tocar o MP3:
 
-.AudioFragment.java
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/AudioFragment.java[AudioFragment.java]
 [source,java]
 ----
 public class AudioFragment extends Fragment {
@@ -277,7 +277,7 @@ public class AudioFragment extends Fragment {
 
 E implementar o método _playMP3_ que é chamado quando o segundo botão for clicado, neste método temos o código de exemplo de como carregar um arquivo MP3 que foi adicionado na pasta assets.
 
-.AudioFragment.java
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/AudioFragment.java[AudioFragment.java]
 [source,java]
 ----
     public void playMP3(View view) {
