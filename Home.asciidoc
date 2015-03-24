@@ -105,3 +105,11 @@ Na classe _TabActivity.java_, vamos alterar a _inner class_ _SectionsPagerAdapte
         }
     }
 ----
+
+
+
+== Trabalhando com Audio
+
+Nesta seção vamos trabalhar algumas formas de carregar e tocar mídias de audio em nossa aplicação.
+
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela6.png[Criando Fragment]
