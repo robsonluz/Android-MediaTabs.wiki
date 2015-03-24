@@ -230,3 +230,33 @@ Vamos também alterar o método _playRingTone_, para carregar e tocar o arquivo 
 Agora vamos ver como tocar um arquivo MP3 que está na pasta assets.
 
 image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela8.png[Arquivo MP3 na pasta assets]
+
+Adicionando um novo botão no layout para Tocar/Pausar o MP3:
+
+.fragment_audio.xml
+[source,xml]
+----
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" tools:context="social.fae.edu.mediatabs.AudioFragment"
+    android:orientation="vertical"
+    android:paddingTop="20dp">
+
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Play/Pause RingTone"
+        android:id="@+id/cmdPlayRingTone"
+        android:layout_gravity="center_horizontal"
+        />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Play/Pause MP3"
+        android:id="@+id/cmdPlayMP3"
+        android:layout_gravity="center_horizontal" />
+
+</LinearLayout>
+----
