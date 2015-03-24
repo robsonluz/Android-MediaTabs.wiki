@@ -3,3 +3,4 @@
 Tutorial que mostra como montar este projeto disponível no GitHub.
 O tutorial apresenta uma forma criar uma aplicação utilizando Tabs, no Android Studio. E também mostra algumas formas de carregar mídias de audio e vídeo.
 
+== Tabs
