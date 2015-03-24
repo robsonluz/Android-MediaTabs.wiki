@@ -56,3 +56,52 @@ import android.media.MediaPlayer;
 import android.os.Bundle;
 import android.support.v4.app.Fragment;
 ----
+
+
+==== Alterando a TabActivity para carregas os _Fragment_ criados: _AudioFragment_ e _VideoFragment_
+
+Na classe _TabActivity.java_, vamos alterar a _inner class_ _SectionsPagerAdapter_, presente dentro do código gerado pelo Android Studio.
+
+* No método _getItem(int position)_ precisamos retornar qual _Fragment_ será chamado para cada Tab
+* No método _getCount_ retornamos a quantidade de Tabs a serem exibidas na Activity
+* E no método _getPageTitle(int position)_ devemos retornar o título que será mostrado na Tab.
+
+.TabActivity.java
+[source,java]
+----
+    public class SectionsPagerAdapter extends FragmentPagerAdapter {
+
+        public SectionsPagerAdapter(FragmentManager fm) {
+            super(fm);
+        }
+
+        @Override
+        public Fragment getItem(int position) {
+            //De acordo com a posição retornamos o Fragment correto
+            if(position==0) {
+                return new AudioFragment();
+            }else if(position==1) {
+                return new VideoFragment();
+            }
+            return null;
+        }
+
+        @Override
+        public int getCount() {
+            // Quantidade de páginas/Tabs.
+            return 2;
+        }
+
+        @Override
+        public CharSequence getPageTitle(int position) {
+            Locale l = Locale.getDefault();
+            switch (position) {
+                case 0:
+                    return "Audio";
+                case 1:
+                    return "Vídeo";
+            }
+            return null;
+        }
+    }
+----
