@@ -224,3 +224,9 @@ Vamos também alterar o método _playRingTone_, para carregar e tocar o arquivo 
         }
     }
 ----
+
+=== Tocando um arquivo MP3 que está na pasta assets
+
+Agora vamos ver como tocar um arquivo MP3 que está na pasta assets.
+
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela8.png[Arquivo MP3 na pasta assets]
