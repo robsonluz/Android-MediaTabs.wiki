@@ -7,7 +7,7 @@ O tutorial apresenta uma forma criar uma aplicação utilizando Tabs, no Android
 
 Nesta seção vamos criar uma aplicação com divisão das telas utilizando Tabs, conforme a imagem abaixo:
 
-image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela1.png[Aplicação com Tabs,height=200]
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela1.png[Aplicação com Tabs,height=500]
 
 === Criando uma Tabbed Activity 
 
