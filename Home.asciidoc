@@ -4,3 +4,11 @@ Tutorial que mostra como montar este projeto disponível no GitHub.
 O tutorial apresenta uma forma criar uma aplicação utilizando Tabs, no Android Studio. E também mostra algumas formas de carregar mídias de audio e vídeo.
 
 == Tabs
+
+Nesta seção vamos criar uma aplicação com divisão das telas utilizando Tabs, conforme a imagem abaixo:
+
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela1.png[Aplicação com Tabs]
+
+Primeiramente, vamos criar uma Activity com suporte a Tabs no Android Studio.
+
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela2.png[Criando Activity com Tabs]
