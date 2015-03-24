@@ -260,3 +260,49 @@ Adicionando um novo botão no layout para Tocar/Pausar o MP3:
 
 </LinearLayout>
 ----
+
+Agora, vamos criar outro MediaPlayer para tocar o MP3:
+
+.AudioFragment.java
+[source,java]
+----
+public class AudioFragment extends Fragment {
+    private MediaPlayer ringtonePlayer;
+    private MediaPlayer mp3Player;
+----
+
+E implementar o método _playMP3_ que é chamado quando o segundo botão for clicado, neste método temos o código de exemplo de como carregar um arquivo MP3 que foi adicionado na pasta assets.
+
+.AudioFragment.java
+[source,java]
+----
+    public void playMP3(View view) {
+        try {
+            if (mp3Player == null) {
+                //Cria o player na primeira vez que o usuario clicou
+                mp3Player = new MediaPlayer();
+
+                //Referencia para o arquivo MP3
+                AssetFileDescriptor descriptor = getActivity().getAssets().openFd(
+                        "audio/jingle_bells.mp3");
+
+                //Adiciona o arquivo jingle_bells.mp3 no Player através do descriptor
+                mp3Player.setDataSource(descriptor.getFileDescriptor(),
+                                        descriptor.getStartOffset(),
+                                        descriptor.getLength());
+
+                descriptor.close();
+                mp3Player.prepare();
+
+            }
+
+            if (mp3Player.isPlaying()) {
+                mp3Player.pause();
+            } else {
+                mp3Player.start();
+            }
+        }catch(Exception ex) {
+            Toast.makeText(this.getActivity(), "Não foi possível reproduzir o MP3", Toast.LENGTH_LONG).show();
+        }
+    }
+----
