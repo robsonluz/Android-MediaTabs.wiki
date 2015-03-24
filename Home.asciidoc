@@ -319,7 +319,8 @@ image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela10
 
 No arquivo de layout do _VideoFragment_, adicionamos um botão para carregar o vídeo, e o component _VideoView_ para exibir o vídeo:
 
-.fragment_video.xml
+
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/res/layout/fragment_video.xml[fragment_video.xml]
 [source,xml]
 ----
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
