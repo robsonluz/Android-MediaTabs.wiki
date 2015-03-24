@@ -35,5 +35,24 @@ image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela5.
 
 Neste exemplo foram criados dois _Fragments_: AudioFragment e VideoFragment
 
-Quando criamos uma Activity com Tabs, o Android Studio espera que as classes que implementam _Fragment_ utilizem as classes disponíveis na biblioteca de _Support_ (biblioteca do Android que implementa recursos Novos em Versões antigas do Android). Porém, quando criamos um _Fragment_, no Android Studio, ele cria sem utilizar esta biblioteca, portanto, precisamos mudar o import de _android.app.Fragment_ para: _android.support.v4.app.Fragment_
+Quando criamos uma Activity com Tabs, o Android Studio espera que as classes que implementam _Fragment_ utilizem as classes disponíveis na biblioteca de _Support_ (biblioteca do Android que implementa recursos Novos em Versões antigas do Android). Porém, quando criamos um _Fragment_, no Android Studio, ele cria sem utilizar esta biblioteca, portanto, precisamos mudar o import de _android.app.Fragment_ para: _android.support.v4.app.Fragment_, nas classes Criadas: AudioFragment e VideoFragment.
 
+
+.AudioFragment.java
+[source,java]
+----
+import android.content.res.AssetFileDescriptor;
+import android.media.MediaPlayer;
+import android.os.Bundle;
+import android.support.v4.app.Fragment;
+----
+
+
+.VideoFragment.java
+[source,java]
+----
+import android.content.res.AssetFileDescriptor;
+import android.media.MediaPlayer;
+import android.os.Bundle;
+import android.support.v4.app.Fragment;
+----
