@@ -66,7 +66,7 @@ Na classe _TabActivity.java_, vamos alterar a _inner class_ _SectionsPagerAdapte
 * No método _getCount_ retornamos a quantidade de Tabs a serem exibidas na Activity
 * E no método _getPageTitle(int position)_ devemos retornar o título que será mostrado na Tab.
 
-.TabActivity.java
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/java/social/fae/edu/mediatabs/TabActivity.java[TabActivity.java]
 [source,java]
 ----
     public class SectionsPagerAdapter extends FragmentPagerAdapter {
@@ -116,7 +116,7 @@ image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela6.
 
 No arquivo de layout do _Fragment_ AudioFragment (/res/layout/fragment_audio.xml), vamos criar um botão para adicionar Tocar/Pausar um ringtone que será adicionado no projeto. Precisamos informar um ID no botão para poder capturar o evento _click_ na classe AudioFragment.
 
-.fragment_audio.xml
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/res/layout/fragment_audio.xml[fragment_audio.xml]
 [source,xml]
 ----
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -237,7 +237,7 @@ image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela9.
 
 Adicionando um novo botão no layout para Tocar/Pausar o MP3:
 
-.fragment_audio.xml
+https://github.com/robsonluz/Android-MediaTabs/blob/master/app/src/main/res/layout/fragment_audio.xml[fragment_audio.xml]
 [source,xml]
 ----
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
