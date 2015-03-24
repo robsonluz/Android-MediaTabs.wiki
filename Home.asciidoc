@@ -113,3 +113,27 @@ Na classe _TabActivity.java_, vamos alterar a _inner class_ _SectionsPagerAdapte
 Nesta seção vamos trabalhar algumas formas de carregar e tocar mídias de audio em nossa aplicação.
 
 image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela6.png[Criando Fragment]
+
+No arquivo de layout do _Fragment_ AudioFragment (/res/layout/fragment_audio.xml), vamos criar um botão para adicionar Tocar/Pausar um ringtone que será adicionado no projeto. Precisamos informar um ID no botão para poder capturar o evento _click_ na classe AudioFragment.
+
+.fragment_audio.xml
+[source,xml]
+----
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" tools:context="social.fae.edu.mediatabs.AudioFragment"
+    android:orientation="vertical"
+    android:paddingTop="20dp">
+
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Play/Pause RingTone"
+        android:id="@+id/cmdPlayRingTone"
+        android:layout_gravity="center_horizontal"
+        />
+
+</LinearLayout>
+----
+
