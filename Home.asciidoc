@@ -19,3 +19,13 @@ image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela2.
 Passando para a próxima tela devemos fornecer o nome da Activity, e na opção _Navigation Style_ vamos escolher a opção: _Action Bar Tabs (with ViewPager)_, isto irá habilitar Tabs e navegação com Gestos entre as Tabs. 
 
 image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela3.png[Criando Activity com Tabs]
+
+==== Fragment
+
+Cada Tab na nossa Activity vai ter uma tela, esta tela será implementada utilizando _Fragment_ do Android.
+Ou seja, se eu eu precisar de duas abas, vou criar dois _Fragment_, um para cada aba.
+
+Criando um Fragment no Android Studio:
+
+image::https://raw.githubusercontent.com/wiki/robsonluz/Android-MediaTabs/tela3.png[Criando Activity com Tabs]
+
